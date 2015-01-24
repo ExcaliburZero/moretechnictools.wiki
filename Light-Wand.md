@@ -6,3 +6,8 @@ The **Light Wand** is a tool that allows the player to turn Stone into light-emi
 | | default:mese_crystal | |
 | technic:battery | bucket:bucket_lava | technic:battery |
 | | technic:battery | |
+
+# Usage Info
+- **Max Charge:** 50000
+- **Power Per Use:** 1000
+- **Power Restored:** 500
