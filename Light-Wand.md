@@ -2,7 +2,7 @@ The **Light Wand** is a tool that allows the player to turn Stone into light-emi
 
 # Crafting Recipe
 | Column 1 | Column 2 | Column 3 |
-| ---- |:----:| ----:|
+|:----:|:----:|:----:|
 | | default:mese_crystal | |
 | technic:battery | bucket:bucket_lava | technic:battery |
 | | technic:battery | |
