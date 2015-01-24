@@ -8,6 +8,6 @@ The **Light Wand** is a tool that allows the player to turn Stone into light-emi
 | | technic:battery | |
 
 # Usage Info
-- **Max Charge:** 50000
-- **Power Per Use:** 1000
-- **Power Restored:** 500
+- **Max Charge:** 30000
+- **Power Per Use:** 1500
+- **Power Restored:** 750
