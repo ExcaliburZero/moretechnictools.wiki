@@ -1,6 +1,8 @@
 Welcome to the moretechnictools wiki!
 
 # Added content
+These are the things that the More Technic Mod adds to Minetest.
+
 ## Tools
 | Name | Image |
 |:-----|:-----:|
