@@ -2,8 +2,12 @@ Welcome to the moretechnictools wiki!
 
 # Added content
 ## Tools
-* [Light Wand](Light Wand)
-* [Cooling Device](Cooling Device)
+| Name | Image |
+|:-----|:-----:|
+|[Light Wand](Light Wand)|![Light Wand](https://raw.githubusercontent.com/ExcaliburZero/moretechnictools/master/textures/moretechnictools_light_wand.png)|
+|[Cooling Device](Cooling Device)|![Cooling Device](https://raw.githubusercontent.com/ExcaliburZero/moretechnictools/master/textures/moretechnictools_cooling_device.png)|
 
 ## Nodes
-* [Heated Stone](Heated Stone)
+| Name | Image |
+|:-----|:-----:|
+|[Heated Stone](Heated Stone)|![Heated Stone](https://raw.githubusercontent.com/ExcaliburZero/moretechnictools/master/textures/moretechnictools_heated_stone.png)|
